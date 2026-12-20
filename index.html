@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chá de Bebê do nosso pequeno · Lista de presentes</title>
+<meta property="og:title" content="Chá de Bebê do nosso pequeno 💙">
+<meta property="og:description" content="Confirme sua presença e escolha um presente da lista.">
+<meta name="theme-color" content="#a3d1f2">
+<style>body{margin:0;background:#c6e4f9;font-family:sans-serif;color:#1f4f7c;display:grid;place-items:center;min-height:100vh;text-align:center;padding:20px}</style>
+</head><body><p id="m">Carregando… 💙</p>
+<script>
+var K="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVlcnp3bHl6cmVmeW5xbXdwdnBjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc3MzEyNjIsImV4cCI6MjExMzMwNzI2Mn0.oLzCKq6rO-k2kaVvxe8jqAUmH5Cb4XviitI5kTKIG94";
+fetch("https://eerzwlyzrefynqmwpvpc.supabase.co/rest/v1/site?select=html&id=eq.1",{headers:{apikey:K,Authorization:"Bearer "+K}})
+.then(function(r){return r.json()})
+.then(function(d){var h=d[0].html.split("__SB_KEY__").join(K);document.open();document.write(h);document.close()})
+.catch(function(){document.getElementById("m").textContent="Não consegui carregar. Verifique a internet e recarregue a página."});
+</script></body></html>
